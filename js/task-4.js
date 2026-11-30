@@ -10,7 +10,7 @@
 // Виведи об’єкт у консоль, а потім очисти форму методом reset().
 // Оформи форму, підписи, поля, кнопку та їхні інтерактивні стани за макетом.
 
-const form = document.querySelector('.form.login-form');
+const form = document.querySelector('.login-form');
 form.addEventListener('submit', event => {
   event.preventDefault();
   const email = form.elements.email.value.trim();

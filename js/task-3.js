@@ -10,7 +10,7 @@
 // Оформи поле введення та текст привітання у файлі стилів за макетом, включно зі станами поля, якщо вони показані.
 
 const input = document.querySelector('#name-input');
-const span = document.querySelector('#name-span');
+const span = document.querySelector('#name-output');
 
 input.addEventListener('input', event => {
   const trimmedName = event.target.value.trim();
